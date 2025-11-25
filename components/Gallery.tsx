@@ -17,7 +17,7 @@ const GalleryImage = ({ src, onClick, delay }: { src: string, onClick: () => voi
 
   return (
     <motion.div
-      className="relative w-full h-full overflow-hidden cursor-pointer group bg-gray-100"
+      className="relative w-full h-full overflow-hidden cursor-pointer group bg-pink-100"
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.7, delay, ease: [0.21, 0.47, 0.32, 0.98] }} // Custom easing
@@ -26,7 +26,7 @@ const GalleryImage = ({ src, onClick, delay }: { src: string, onClick: () => voi
     >
       {/* Loading Skeleton */}
       <div 
-        className={`absolute inset-0 bg-gray-200 z-10 transition-opacity duration-500 ${isLoaded ? 'opacity-0 pointer-events-none' : 'opacity-100 animate-pulse'}`} 
+        className={`absolute inset-0 bg-pink-200 z-10 transition-opacity duration-500 ${isLoaded ? 'opacity-0 pointer-events-none' : 'opacity-100 animate-pulse'}`} 
       />
 
       {/* Image with Blur-Up Effect */}
@@ -114,10 +114,10 @@ const Gallery: React.FC<GalleryProps> = ({ images }) => {
 
   return (
     <div className="w-full">
-        <div className="flex flex-col items-center mb-10 text-center px-4">
-            <ImageIcon className="text-wedding-red mb-3 opacity-80" size={28} />
-            <h2 className="text-3xl font-script text-wedding-gold font-bold">Album Hình Cưới</h2>
-            <div className="w-16 h-0.5 bg-wedding-red mt-3 rounded-full opacity-50"></div>
+        <div className="flex flex-col items-center mb-5 text-center px-4 pt-2">
+            <ImageIcon className="text-pink-600 mb-2 opacity-80" size={20} />
+            <h2 className="text-xl font-script text-pink-700 font-bold">Album Hình Cưới</h2>
+            <div className="w-10 h-0.5 bg-pink-400 mt-2 rounded-full opacity-50"></div>
         </div>
 
         {/* Justified Block Layout */}
